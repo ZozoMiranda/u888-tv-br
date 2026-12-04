@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://u888.tv.br/sitemap.xml
+Sitemap: https://u888oficial.com/sitemap.xml
